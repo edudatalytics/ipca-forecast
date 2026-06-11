@@ -1,0 +1,4 @@
+modelo,mae,rmse,mape
+XGBoost,0.0617,0.0936,38.6700
+SARIMA,0.1952,0.2319,100.2600
+Ensemble,0.0880,0.1180,52.0600
